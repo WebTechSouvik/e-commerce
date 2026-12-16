@@ -5,7 +5,7 @@ import cookieParser from "cookie-parser"
 import fileupload from "express-fileupload"
 import path from "path"
 import swaggerUi  from "swagger-ui-express"
-import swagerFile from "./swagger-output.json" assert { type: "json" }
+import swagerFile from "./swagger-output.json" with { type: "json" }
 
 const app = express();
 app.use(cors({
