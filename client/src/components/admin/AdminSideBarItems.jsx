@@ -18,11 +18,10 @@ const AdminSideBar = ({ isMobile }) => {
 	return (
 		<>
 			<div
-				className={`${
-					isMobile
+				className={`${isMobile
 						? "lg:hidden"
-						: "hidden lg:flex fixed w-1/4 border-r-2 border-gray-300 h-full top-[70px]"
-				} flex flex-col gap-10  pl-4`}
+						: "hidden lg:flex fixed w-[300px] border-r-2 border-gray-300 h-full top-[70px] col-span-1"
+					} flex flex-col gap-10  pl-4`}
 			>
 				<h3 className="border-b border-solid  border-black w-max mx-auto px-5 text-xl pb-1 hidden lg:block translate-x-[-14px] mt-10">
 					Admin Panel

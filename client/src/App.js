@@ -44,9 +44,9 @@ function App() {
   });
 
   return (
-    <div className="App ">
+    <>
       <BrowserRouter>
-        <ScrollToTop/>
+        <ScrollToTop />
         <Header />
         <Routes>
           <Route path="/" element={<HomePage />} />
@@ -82,8 +82,9 @@ function App() {
         </Routes>
         <Footer />
       </BrowserRouter>
-      <Toaster richColors position="top-center"/>
-    </div>
+      <Toaster richColors position="top-center" />
+    </>
+
   );
 }
 
