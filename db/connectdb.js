@@ -7,7 +7,6 @@ const connectDb = async () => {
 		);
 		console.log(
 			"connect mongodb sucessfilly!! db host",
-			connection.connection.host,
 		);
 	} catch (err) {
 		console.log("mongo db connetion failed", err);
