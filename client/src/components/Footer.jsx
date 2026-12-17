@@ -7,7 +7,7 @@ const Footer = () => {
       <div className="container px-5 py-8 mx-auto flex items-center sm:flex-row flex-col">
         <div className="flex items-center md:justify-start text-white flex-col lg:flex-row">
           <span class="ml-3 text-xl text-[#ff6347]">ECOMMERCE.</span>
-          <p className="text-sm text-black font-bold sm:ml-4 sm:pl-4 sm:border-l-2 sm:border-gray-800 sm:py-2 sm:mt-0 mt-4">Copyright 2021—
+          <p className="text-sm text-black font-bold sm:ml-4 sm:pl-4 sm:border-l-2 sm:border-gray-800 sm:py-2 sm:mt-0 mt-4">Copyright {new Date().getFullYear()}—
             <a href="https://twitter.com/knyttneve" className="text-gray-500 ml-1" target="_blank" rel="noopener noreferrer">@WebTechSvk</a>
           </p>
         </div>

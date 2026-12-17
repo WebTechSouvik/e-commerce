@@ -64,7 +64,7 @@ function App() {
             <Route path="/shipping" element={<ShippingPage />} />
             <Route path="/payment" element={<PaymentPage />} />
             <Route path="/order/confirm" element={<ConfirmOrderPage />} />
-            <Route path="/order/sucess" element={<SucessOrderPage />} />
+            <Route path="/order/success" element={<SucessOrderPage />} />
             <Route path="/order/me" element={<OrderPage />} />
             <Route path="/order/:Id" element={<OrderDetalisPage />} />
           </Route>

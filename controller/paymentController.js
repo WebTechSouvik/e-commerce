@@ -9,7 +9,7 @@ export const createCheckoutSession = asyncHandler(async (req, res) => {
 
     const lineItems = orderItems.map((item) => ({
         price_data: {
-              currency: "INR",
+            currency: "INR",
             product_data: {
                 name: item.product.name,
                 images: item.product.images.map((image) => image.url),
@@ -21,11 +21,11 @@ export const createCheckoutSession = asyncHandler(async (req, res) => {
     const session = await stripe.checkout.sessions.create({
         ui_mode: "embedded",
         currency: "INR",
-       billing_address_collection:"required",
-        
+        billing_address_collection: "required",
+
         line_items: lineItems,
         mode: "payment",
-        return_url: "http://localhost:3000/order/sucess",
+        return_url: `${process.env.FRONTEND_URL}/order/success`,
     });
 
     res.send({ clientSecret: session.client_secret });
